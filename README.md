@@ -333,6 +333,7 @@ Aquele curso do cousera
 - [Elm-lang - Examples](http://elm-lang.org/examples)
 - [Elm-lang - Time travel Debug](http://debug.elm-lang.org/edit/Mario.elm)
 - [Learn You a Elm](http://learnyouanelm.github.io/)
+- [LearnX](https://learnx.pro) - AI exam prep and quiz generator that turns PDFs, lecture slides, and class notes into exam-style practice quizzes with spaced repetition and a personalized study plan (free to start).
 
 #### Stuff
 - [React Elm Components](https://github.com/evancz/react-elm-components)
